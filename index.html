@@ -7,18 +7,35 @@
 <title>WINNER ELECTRICALS | Electrical & Automation Solutions</title>
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif !important;
+font-style:normal !important;
+letter-spacing:normal !important;
+font-variant:normal !important;
+}
+
 html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#071426;color:#fff;line-height:1.6}
+
+body{
+font-family:Arial, Helvetica, sans-serif;
+font-size:16px;
+font-weight:400;
+background:#ffffff;
+color:#111111;
+line-height:1.6
+}
 
 header{
-background:#0b1d35;
+background:#ffffff;
 padding:15px 7%;
 display:flex;
 align-items:center;
 justify-content:space-between;
 flex-wrap:wrap;
-border-bottom:1px solid #173e65
+border-bottom:1px solid #dce8f2
 }
 
 .logo{display:flex;align-items:center;gap:12px}
@@ -33,16 +50,26 @@ border:3px solid #16a8ff;
 padding:3px
 }
 
-.logo h2{font-size:21px;color:#fff}
-.logo span{color:#16a8ff}
+.logo h2{
+font-size:21px;
+color:#111;
+font-weight:700
+}
+
+.logo span{
+color:#078be0;
+font-weight:700
+}
 
 nav a{
-color:#fff;
+color:#111;
 text-decoration:none;
 margin:8px;
-font-size:14px
+font-size:14px;
+font-weight:400
 }
-nav a:hover{color:#16a8ff}
+
+nav a:hover{color:#078be0}
 
 .hero{
 min-height:480px;
@@ -50,19 +77,27 @@ padding:100px 8%;
 display:flex;
 align-items:center;
 background:
-linear-gradient(110deg,rgba(7,20,38,.78) 55%,rgba(7,59,104,.48)),
+linear-gradient(110deg,rgba(255,255,255,.88) 55%,rgba(220,241,255,.65)),
 url("./hero-electric-blue.png") center/cover no-repeat
 }
 
 .hero h1{
 font-size:clamp(35px,6vw,58px);
 line-height:1.15;
-margin-bottom:20px
+margin-bottom:20px;
+color:#111;
+font-weight:700
 }
-.hero h1 span{color:#19a9ff}
+
+.hero h1 span{
+color:#078be0;
+font-weight:700
+}
+
 .hero p{
-color:#c5d5e8;
+color:#333;
 font-size:18px;
+font-weight:400;
 max-width:650px;
 margin-bottom:28px
 }
@@ -74,22 +109,32 @@ color:white;
 padding:13px 25px;
 border-radius:6px;
 text-decoration:none;
-font-weight:bold
+font-weight:600
 }
 
+.btn:hover{background:#056db2}
+
 section{padding:75px 8%}
+
 .section-title{
 text-align:center;
 font-size:32px;
-margin-bottom:35px
+margin-bottom:35px;
+color:#111;
+font-weight:700
 }
-.section-title span{color:#16a8ff}
+
+.section-title span{
+color:#078be0;
+font-weight:700
+}
 
 .about{
 text-align:center;
 max-width:850px;
 margin:auto;
-color:#c5d5e8
+color:#333;
+font-weight:400
 }
 
 .cards{
@@ -99,24 +144,51 @@ gap:20px
 }
 
 .card{
-background:#10243d;
-border:1px solid #1b4165;
+background:#ffffff;
+border:1px solid #d8e5ef;
 padding:25px;
 border-radius:12px;
-text-align:center
+text-align:center;
+box-shadow:0 4px 14px rgba(0,0,0,.05)
 }
-.card h3{color:#24aaff;margin-bottom:10px}
-.card p{color:#c5d5e8;font-size:14px}
 
-.projects{background:#0b1d35}
+.card h3{
+color:#078be0;
+margin-bottom:10px;
+font-size:18px;
+font-weight:700
+}
+
+.card p{
+color:#333;
+font-size:14px;
+font-weight:400
+}
+
+.product-photo{
+display:block;
+max-width:100%;
+height:auto;
+margin:0 auto 18px;
+border-radius:6px
+}
+
+.projects{background:#f2f7fc}
+
 .project-note{
 text-align:center;
-color:#b9cce0;
-margin-bottom:25px
+color:#444;
+margin-bottom:25px;
+font-weight:400
 }
 
 .contact{text-align:center}
-.contact p{color:#c5d5e8;margin:10px}
+
+.contact p{
+color:#333;
+margin:10px;
+font-weight:400
+}
 
 /* SOCIAL MEDIA ICONS */
 .social-links{
@@ -132,10 +204,10 @@ flex-wrap:wrap
 display:flex;
 align-items:center;
 gap:10px;
-color:#fff;
+color:#111;
 text-decoration:none;
-background:#10243d;
-border:1px solid #1b4165;
+background:#ffffff;
+border:1px solid #d8e5ef;
 padding:12px 20px;
 border-radius:10px;
 transition:.3s
@@ -143,6 +215,7 @@ transition:.3s
 
 .social-link:hover{
 background:#078be0;
+color:#fff;
 transform:translateY(-4px)
 }
 
@@ -154,15 +227,17 @@ flex-shrink:0
 
 .social-link span{
 font-size:15px;
-font-weight:bold
+font-weight:600
 }
 
 footer{
-background:#06101e;
+background:#f1f5f9;
 text-align:center;
 padding:22px;
-color:#91a9c2;
-font-size:13px
+color:#333;
+font-size:13px;
+font-weight:400;
+border-top:1px solid #dce8f2
 }
 
 .footer-social{
@@ -179,8 +254,8 @@ justify-content:center;
 width:42px;
 height:42px;
 border-radius:50%;
-background:#10243d;
-border:1px solid #1b4165;
+background:#ffffff;
+border:1px solid #d8e5ef;
 transition:.3s
 }
 
@@ -241,14 +316,54 @@ Our focus is on quality workmanship, reliable performance and customer satisfact
 <h2 class="section-title">Our <span>Products</span></h2>
 
 <div class="cards">
-<div class="card"><h3>PCC Panel</h3><p>Power Control Centre Panels</p></div>
-<div class="card"><h3>MCC Panel</h3><p>Motor Control Centre Panels</p></div>
-<div class="card"><h3>APFC Panel</h3><p>Automatic Power Factor Correction</p></div>
-<div class="card"><h3>PLC Panel</h3><p>Industrial Automation Control</p></div>
-<div class="card"><h3>VFD Panel</h3><p>Variable Frequency Drive Solutions</p></div>
-<div class="card"><h3>ACB Panel</h3><p>Air Circuit Breaker Panels</p></div>
-<div class="card"><h3>AMF Panel</h3><p>Automatic Mains Failure Panels</p></div>
-<div class="card"><h3>Other Solutions</h3><p>Custom Electrical Panel Solutions</p></div>
+
+<div class="card">
+<h3>PCC Panel</h3>
+<p>Power Control Centre Panels</p>
+</div>
+
+<div class="card">
+<img class="product-photo" src="./1000103370.jpg.png" alt="MCC Panel">
+<h3>MCC Panel</h3>
+<p>Motor Control Centre Panels</p>
+</div>
+
+<div class="card">
+<h3>APFC Panel</h3>
+<p>Automatic Power Factor Correction</p>
+</div>
+
+<div class="card">
+<h3>PLC Panel</h3>
+<p>Industrial Automation Control</p>
+</div>
+
+<div class="card">
+<h3>VFD Panel</h3>
+<p>Variable Frequency Drive Solutions</p>
+</div>
+
+<div class="card">
+<img class="product-photo" src="./acb-panel.jpg.png" alt="ACB Panel">
+<h3>ACB Panel</h3>
+<p>Air Circuit Breaker Panels</p>
+</div>
+
+<div class="card">
+<h3>AMF Panel</h3>
+<p>Automatic Mains Failure Panels</p>
+</div>
+
+<div class="card">
+<h3>DB PANEL</h3>
+<p>Distribution Board Panels</p>
+</div>
+
+<div class="card">
+<h3>Other Solutions</h3>
+<p>Custom Electrical Panel Solutions</p>
+</div>
+
 </div>
 </section>
 
@@ -257,9 +372,22 @@ Our focus is on quality workmanship, reliable performance and customer satisfact
 <p class="project-note">Explore our electrical panel manufacturing and automation work.</p>
 
 <div class="cards">
-<div class="card"><h3>Electrical Panels</h3><p>Panel manufacturing and assembly</p></div>
-<div class="card"><h3>Industrial Wiring</h3><p>Professional wiring and installation</p></div>
-<div class="card"><h3>Automation Work</h3><p>Control and automation solutions</p></div>
+
+<div class="card">
+<h3>Electrical Panels</h3>
+<p>Panel manufacturing and assembly</p>
+</div>
+
+<div class="card">
+<h3>Industrial Wiring</h3>
+<p>Professional wiring and installation</p>
+</div>
+
+<div class="card">
+<h3>Automation Work</h3>
+<p>Control and automation solutions</p>
+</div>
+
 </div>
 </section>
 
@@ -290,9 +418,9 @@ aria-label="Find Winner Electronics on Google Maps">
 <span>Google Maps</span>
 </a>
 
-<!-- INSTAGRAM LINK: REPLACE YOUR_USERNAME -->
+<!-- INSTAGRAM LINK -->
 <a class="social-link"
-href="https://www.instagram.com/YOUR_USERNAME/"
+href="https://www.instagram.com/winner_electronics_nashik/"
 target="_blank"
 rel="noopener noreferrer"
 aria-label="Follow Winner Electronics on Instagram">
@@ -328,7 +456,7 @@ target="_blank" rel="noopener noreferrer" aria-label="Google Maps">
 </svg>
 </a>
 
-<a href="https://www.instagram.com/YOUR_USERNAME/"
+<a href="https://www.instagram.com/winner_electronics_nashik/"
 target="_blank" rel="noopener noreferrer" aria-label="Instagram">
 
 <svg viewBox="0 0 24 24" fill="none"
