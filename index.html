@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>WINNER ELECTRICALS | Electrical & Automation Solutions</title>
 
 <style>
@@ -20,25 +21,31 @@ font-variant:normal !important;
 html{scroll-behavior:smooth}
 
 body{
-font-family:Arial, Helvetica, sans-serif;
+background:#fff;
+color:#111;
 font-size:16px;
 font-weight:400;
-background:#ffffff;
-color:#111111;
-line-height:1.6
+line-height:1.6;
 }
 
 header{
-background:#ffffff;
+background:#fff;
 padding:15px 7%;
 display:flex;
 align-items:center;
 justify-content:space-between;
 flex-wrap:wrap;
-border-bottom:1px solid #dce8f2
+border-bottom:1px solid #dce8f2;
+position:sticky;
+top:0;
+z-index:100;
 }
 
-.logo{display:flex;align-items:center;gap:12px}
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+}
 
 .logo img{
 width:65px;
@@ -47,59 +54,54 @@ object-fit:contain;
 background:#fff;
 border-radius:50%;
 border:3px solid #16a8ff;
-padding:3px
+padding:3px;
 }
 
 .logo h2{
 font-size:21px;
 color:#111;
-font-weight:700
+font-weight:700;
 }
 
-.logo span{
-color:#078be0;
-font-weight:700
-}
+.logo span{color:#078be0}
 
 nav a{
 color:#111;
 text-decoration:none;
 margin:8px;
 font-size:14px;
-font-weight:400
+font-weight:400;
 }
 
 nav a:hover{color:#078be0}
 
 .hero{
-min-height:480px;
+min-height:500px;
 padding:100px 8%;
 display:flex;
 align-items:center;
 background:
-linear-gradient(110deg,rgba(255,255,255,.88) 55%,rgba(220,241,255,.65)),
-url("./hero-electric-blue.png") center/cover no-repeat
+linear-gradient(110deg,rgba(255,255,255,.90) 55%,rgba(220,241,255,.68)),
+url("./hero-electric-blue.png") center/cover no-repeat;
 }
+
+.hero-content{max-width:750px}
 
 .hero h1{
 font-size:clamp(35px,6vw,58px);
 line-height:1.15;
 margin-bottom:20px;
 color:#111;
-font-weight:700
+font-weight:700;
 }
 
-.hero h1 span{
-color:#078be0;
-font-weight:700
-}
+.hero h1 span{color:#078be0}
 
 .hero p{
 color:#333;
 font-size:18px;
-font-weight:400;
 max-width:650px;
-margin-bottom:28px
+margin-bottom:28px;
 }
 
 .btn{
@@ -109,24 +111,50 @@ color:white;
 padding:13px 25px;
 border-radius:6px;
 text-decoration:none;
-font-weight:600
+font-weight:600;
+transition:.3s;
 }
 
-.btn:hover{background:#056db2}
+.btn:hover{
+background:#056db2;
+transform:translateY(-2px);
+}
+
+.btn-outline{
+display:inline-block;
+border:2px solid #078be0;
+color:#078be0;
+padding:11px 23px;
+border-radius:6px;
+text-decoration:none;
+font-weight:600;
+margin-left:10px;
+transition:.3s;
+}
+
+.btn-outline:hover{
+background:#078be0;
+color:#fff;
+}
 
 section{padding:75px 8%}
 
 .section-title{
 text-align:center;
 font-size:32px;
-margin-bottom:35px;
+margin-bottom:15px;
 color:#111;
-font-weight:700
+font-weight:700;
 }
 
-.section-title span{
-color:#078be0;
-font-weight:700
+.section-title span{color:#078be0}
+
+.section-subtitle{
+text-align:center;
+max-width:750px;
+margin:0 auto 38px;
+color:#555;
+font-size:15px;
 }
 
 .about{
@@ -134,35 +162,59 @@ text-align:center;
 max-width:850px;
 margin:auto;
 color:#333;
-font-weight:400
 }
+
+.owner-box{
+margin:35px auto 0;
+max-width:600px;
+padding:25px;
+background:#f2f8fd;
+border:1px solid #d8e5ef;
+border-left:5px solid #078be0;
+border-radius:10px;
+text-align:left;
+}
+
+.owner-box h3{
+color:#078be0;
+font-size:21px;
+margin-bottom:5px;
+}
+
+.owner-box p{color:#444}
 
 .cards{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
-gap:20px
+gap:20px;
 }
 
 .card{
-background:#ffffff;
+background:#fff;
 border:1px solid #d8e5ef;
 padding:25px;
 border-radius:12px;
 text-align:center;
-box-shadow:0 4px 14px rgba(0,0,0,.05)
+box-shadow:0 4px 14px rgba(0,0,0,.05);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 9px 22px rgba(0,0,0,.10);
+border-color:#078be0;
 }
 
 .card h3{
 color:#078be0;
 margin-bottom:10px;
 font-size:18px;
-font-weight:700
+font-weight:700;
 }
 
 .card p{
-color:#333;
+color:#444;
 font-size:14px;
-font-weight:400
 }
 
 .product-photo{
@@ -170,8 +222,83 @@ display:block;
 max-width:100%;
 height:auto;
 margin:0 auto 18px;
-border-radius:6px
+border-radius:6px;
 }
+
+.service-icon{
+width:55px;
+height:55px;
+margin:0 auto 15px;
+display:flex;
+align-items:center;
+justify-content:center;
+background:#e8f5ff;
+color:#078be0;
+border-radius:12px;
+font-size:27px;
+font-weight:700;
+}
+
+.services-section{background:#f7fbff}
+
+.why-section{background:#fff}
+
+.why-card{
+text-align:left;
+}
+
+.why-card h3{
+display:flex;
+align-items:center;
+gap:8px;
+}
+
+.why-card h3 span{color:#078be0}
+
+.industries-section{background:#f2f7fc}
+
+.industry-card{
+padding:22px 15px;
+}
+
+.industry-card h3{margin-bottom:5px}
+
+.process-section{background:#fff}
+
+.process-card{
+position:relative;
+}
+
+.process-number{
+width:42px;
+height:42px;
+margin:0 auto 15px;
+display:flex;
+align-items:center;
+justify-content:center;
+background:#078be0;
+color:#fff;
+border-radius:50%;
+font-weight:700;
+font-size:18px;
+}
+
+.commitment{
+background:linear-gradient(110deg,#eaf6ff,#f7fbff);
+text-align:center;
+}
+
+.commitment-content{
+max-width:850px;
+margin:auto;
+}
+
+.commitment h2{
+font-size:30px;
+margin-bottom:15px;
+}
+
+.commitment p{color:#444}
 
 .projects{background:#f2f7fc}
 
@@ -179,7 +306,6 @@ border-radius:6px
 text-align:center;
 color:#444;
 margin-bottom:25px;
-font-weight:400
 }
 
 .contact{text-align:center}
@@ -187,17 +313,50 @@ font-weight:400
 .contact p{
 color:#333;
 margin:10px;
-font-weight:400
 }
 
-/* SOCIAL MEDIA ICONS */
+.contact-details{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+max-width:850px;
+margin:35px auto 0;
+}
+
+.contact-item{
+padding:20px;
+background:#f5f9fd;
+border:1px solid #d8e5ef;
+border-radius:10px;
+}
+
+.contact-item h3{
+color:#078be0;
+font-size:17px;
+margin-bottom:7px;
+}
+
+.contact-item p{
+color:#333;
+overflow-wrap:anywhere;
+}
+
+.contact-item a{
+color:#111;
+text-decoration:none;
+}
+
+.contact-item a:hover{color:#078be0}
+
+/* SOCIAL MEDIA */
+
 .social-links{
 display:flex;
 justify-content:center;
 align-items:center;
 gap:25px;
 margin-top:30px;
-flex-wrap:wrap
+flex-wrap:wrap;
 }
 
 .social-link{
@@ -206,45 +365,50 @@ align-items:center;
 gap:10px;
 color:#111;
 text-decoration:none;
-background:#ffffff;
+background:#fff;
 border:1px solid #d8e5ef;
 padding:12px 20px;
 border-radius:10px;
-transition:.3s
+transition:.3s;
 }
 
 .social-link:hover{
 background:#078be0;
 color:#fff;
-transform:translateY(-4px)
+transform:translateY(-4px);
 }
 
 .social-link svg{
 width:30px;
 height:30px;
-flex-shrink:0
+flex-shrink:0;
 }
 
 .social-link span{
 font-size:15px;
-font-weight:600
+font-weight:600;
 }
 
 footer{
 background:#f1f5f9;
 text-align:center;
-padding:22px;
+padding:25px;
 color:#333;
 font-size:13px;
-font-weight:400;
-border-top:1px solid #dce8f2
+border-top:1px solid #dce8f2;
+}
+
+.footer-owner{
+color:#078be0;
+font-weight:600;
+margin-bottom:8px;
 }
 
 .footer-social{
 display:flex;
 justify-content:center;
 gap:22px;
-margin-bottom:12px
+margin-bottom:12px;
 }
 
 .footer-social a{
@@ -254,36 +418,65 @@ justify-content:center;
 width:42px;
 height:42px;
 border-radius:50%;
-background:#ffffff;
+background:#fff;
 border:1px solid #d8e5ef;
-transition:.3s
+transition:.3s;
 }
 
 .footer-social a:hover{
 background:#078be0;
-transform:translateY(-3px)
+transform:translateY(-3px);
 }
 
 .footer-social svg{
 width:23px;
-height:23px
+height:23px;
 }
 
 @media(max-width:600px){
-header{justify-content:center;gap:15px}
+
+header{
+justify-content:center;
+gap:15px;
+position:relative;
+}
+
 nav{text-align:center}
+
+nav a{
+display:inline-block;
+margin:5px;
+}
+
 .hero{padding:75px 7%}
-.logo img{width:60px;height:60px}
+
+.logo img{
+width:60px;
+height:60px;
+}
+
 .logo h2{font-size:18px}
+
+.btn-outline{
+margin:12px 0 0;
+}
+
+section{padding:60px 7%}
+
+.section-title{font-size:27px}
+
 }
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
+
 <div class="logo">
-<img src="./logo.png" alt="Winner Electricals Circular Logo">
+<img src="./logo.png" alt="Winner Electricals Logo">
 <h2>WINNER <span>ELECTRICALS</span></h2>
 </div>
 
@@ -291,29 +484,66 @@ nav{text-align:center}
 <a href="#home">Home</a>
 <a href="#about">About</a>
 <a href="#services">Products</a>
+<a href="#solutions">Services</a>
 <a href="#projects">Projects</a>
 <a href="#contact">Contact</a>
 </nav>
+
 </header>
 
+<!-- HERO -->
+
 <div class="hero" id="home">
-<div>
-<h1>Smart Electrical &<br><span>Automation Solutions</span></h1>
-<p>Reliable Electrical Control Panels, Industrial Automation and Custom Engineering Solutions.</p>
+<div class="hero-content">
+
+<h1>
+Smart Electrical &<br>
+<span>Automation Solutions</span>
+</h1>
+
+<p>
+Reliable Electrical Control Panels, Industrial Automation and Custom Engineering Solutions.
+</p>
+
 <a class="btn" href="#contact">Contact Us</a>
+<a class="btn-outline" href="#services">Explore Products</a>
+
 </div>
 </div>
 
+<!-- ABOUT -->
+
 <section id="about">
+
 <h2 class="section-title">About <span>Us</span></h2>
+
+<p class="section-subtitle">
+Your trusted partner for electrical panel manufacturing and industrial automation solutions.
+</p>
+
 <p class="about">
 WINNER ELECTRICALS provides electrical panel solutions and industrial automation services.
 Our focus is on quality workmanship, reliable performance and customer satisfaction.
+We aim to deliver practical electrical solutions according to customer requirements.
 </p>
+
+<div class="owner-box">
+<h3>Mr. Sunil Narkhede</h3>
+<p>Owner – WINNER ELECTRICALS</p>
+<p>Committed to delivering quality electrical panel solutions and professional service.</p>
+</div>
+
 </section>
 
+<!-- PRODUCTS -->
+
 <section id="services">
+
 <h2 class="section-title">Our <span>Products</span></h2>
+
+<p class="section-subtitle">
+Electrical control panels and distribution solutions for different industrial requirements.
+</p>
 
 <div class="cards">
 
@@ -367,40 +597,257 @@ Our focus is on quality workmanship, reliable performance and customer satisfact
 </div>
 </section>
 
-<section class="projects" id="projects">
-<h2 class="section-title">Our <span>Projects</span></h2>
-<p class="project-note">Explore our electrical panel manufacturing and automation work.</p>
+<!-- SERVICES -->
+
+<section class="services-section" id="solutions">
+
+<h2 class="section-title">Our <span>Services</span></h2>
+
+<p class="section-subtitle">
+Electrical panel related services and solutions to support industrial operations.
+</p>
 
 <div class="cards">
 
 <div class="card">
-<h3>Electrical Panels</h3>
-<p>Panel manufacturing and assembly</p>
+<div class="service-icon">01</div>
+<h3>Panel Manufacturing</h3>
+<p>Electrical panel fabrication, assembly and manufacturing solutions.</p>
 </div>
 
 <div class="card">
-<h3>Industrial Wiring</h3>
-<p>Professional wiring and installation</p>
+<div class="service-icon">02</div>
+<h3>Panel Wiring</h3>
+<p>Control wiring and power wiring for electrical panels.</p>
 </div>
 
 <div class="card">
-<h3>Automation Work</h3>
-<p>Control and automation solutions</p>
+<div class="service-icon">03</div>
+<h3>Panel Installation</h3>
+<p>Electrical panel installation and related project support.</p>
+</div>
+
+<div class="card">
+<div class="service-icon">04</div>
+<h3>Industrial Automation</h3>
+<p>Automation and control panel solutions for industrial applications.</p>
+</div>
+
+<div class="card">
+<div class="service-icon">05</div>
+<h3>Electrical Maintenance</h3>
+<p>Electrical panel inspection and maintenance support.</p>
+</div>
+
+<div class="card">
+<div class="service-icon">06</div>
+<h3>Custom Solutions</h3>
+<p>Electrical panel solutions designed around project requirements.</p>
 </div>
 
 </div>
 </section>
 
+<!-- WHY CHOOSE US -->
+
+<section class="why-section">
+
+<h2 class="section-title">Why Choose <span>Winner?</span></h2>
+
+<p class="section-subtitle">
+Our approach is focused on quality, practical solutions and customer requirements.
+</p>
+
+<div class="cards">
+
+<div class="card why-card">
+<h3><span>✓</span> Quality Workmanship</h3>
+<p>Attention to panel assembly, wiring and finishing.</p>
+</div>
+
+<div class="card why-card">
+<h3><span>✓</span> Customer Focus</h3>
+<p>Solutions based on customer needs and project requirements.</p>
+</div>
+
+<div class="card why-card">
+<h3><span>✓</span> Reliable Solutions</h3>
+<p>Practical electrical panel solutions for industrial applications.</p>
+</div>
+
+<div class="card why-card">
+<h3><span>✓</span> Professional Approach</h3>
+<p>Focus on organized work and project coordination.</p>
+</div>
+
+</div>
+</section>
+
+<!-- INDUSTRIES -->
+
+<section class="industries-section">
+
+<h2 class="section-title">Industries We <span>Serve</span></h2>
+
+<p class="section-subtitle">
+Electrical panel and automation solutions for a range of industrial applications.
+</p>
+
+<div class="cards">
+
+<div class="card industry-card">
+<div class="service-icon">01</div>
+<h3>Manufacturing</h3>
+<p>Electrical control solutions for manufacturing facilities.</p>
+</div>
+
+<div class="card industry-card">
+<div class="service-icon">02</div>
+<h3>Industrial Plants</h3>
+<p>Power distribution and motor control applications.</p>
+</div>
+
+<div class="card industry-card">
+<div class="service-icon">03</div>
+<h3>Commercial Buildings</h3>
+<p>Electrical distribution and control panel applications.</p>
+</div>
+
+<div class="card industry-card">
+<div class="service-icon">04</div>
+<h3>Infrastructure</h3>
+<p>Electrical panel solutions for infrastructure projects.</p>
+</div>
+
+</div>
+</section>
+
+<!-- WORK PROCESS -->
+
+<section class="process-section">
+
+<h2 class="section-title">Our Work <span>Process</span></h2>
+
+<p class="section-subtitle">
+A systematic approach to understanding and delivering electrical panel requirements.
+</p>
+
+<div class="cards">
+
+<div class="card process-card">
+<div class="process-number">1</div>
+<h3>Understand</h3>
+<p>Understand customer requirements and project specifications.</p>
+</div>
+
+<div class="card process-card">
+<div class="process-number">2</div>
+<h3>Plan</h3>
+<p>Plan the panel solution according to the application.</p>
+</div>
+
+<div class="card process-card">
+<div class="process-number">3</div>
+<h3>Manufacture</h3>
+<p>Panel assembly and wiring according to project requirements.</p>
+</div>
+
+<div class="card process-card">
+<div class="process-number">4</div>
+<h3>Deliver</h3>
+<p>Coordinate project completion and delivery requirements.</p>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+
+<section class="projects" id="projects">
+
+<h2 class="section-title">Our <span>Projects</span></h2>
+
+<p class="project-note">
+Explore our electrical panel manufacturing and automation work.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<h3>Electrical Panels</h3>
+<p>Panel manufacturing and assembly.</p>
+</div>
+
+<div class="card">
+<h3>Industrial Wiring</h3>
+<p>Professional wiring and installation.</p>
+</div>
+
+<div class="card">
+<h3>Automation Work</h3>
+<p>Control and automation solutions.</p>
+</div>
+
+</div>
+</section>
+
+<!-- QUALITY COMMITMENT -->
+
+<section class="commitment">
+
+<div class="commitment-content">
+<h2>Quality & <span>Commitment</span></h2>
+
+<p>
+At WINNER ELECTRICALS, we focus on quality workmanship, organized panel assembly and customer satisfaction.
+Our goal is to provide dependable electrical panel solutions for every project.
+</p>
+
+<br>
+
+<a class="btn" href="#contact">Discuss Your Requirement</a>
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
 <section class="contact" id="contact">
+
 <h2 class="section-title">Contact <span>Us</span></h2>
 
-<p>For electrical panel and automation enquiries, contact WINNER ELECTRICALS.</p>
+<p>
+For electrical panel and automation enquiries, contact WINNER ELECTRICALS.
+</p>
 
-<a class="btn" href="mailto:winnerelect@gmail.com">Email Us</a>
+<div class="contact-details">
+
+<div class="contact-item">
+<h3>Owner</h3>
+<p>Mr. Sunil Narkhede</p>
+</div>
+
+<div class="contact-item">
+<h3>Email</h3>
+<p><a href="mailto:winnerelect@gmail.com">winnerelect@gmail.com</a></p>
+</div>
+
+<div class="contact-item">
+<h3>Phone</h3>
+<p><a href="tel:+919822256267">+91 98222 56267</a></p>
+</div>
+
+<div class="contact-item">
+<h3>Address</h3>
+<p>W-178, MIDC Ambad, Nashik, Maharashtra 422010, India</p>
+</div>
+
+</div>
 
 <div class="social-links">
 
-<!-- GOOGLE MAPS LINK -->
+<!-- GOOGLE MAPS -->
+
 <a class="social-link"
 href="https://www.google.com/maps/search/?api=1&query=Winner+Electronics%2C+W-178%2C+MIDC+Ambad%2C+Nashik%2C+Maharashtra+422010%2C+India"
 target="_blank"
@@ -418,7 +865,8 @@ aria-label="Find Winner Electronics on Google Maps">
 <span>Google Maps</span>
 </a>
 
-<!-- INSTAGRAM LINK -->
+<!-- INSTAGRAM -->
+
 <a class="social-link"
 href="https://www.instagram.com/winner_electronics_nashik/"
 target="_blank"
@@ -438,7 +886,14 @@ stroke="#E1306C" stroke-width="2"/>
 </a>
 
 </div>
+
+<br>
+
+<a class="btn" href="mailto:winnerelect@gmail.com">Email Us</a>
+
 </section>
+
+<!-- FOOTER -->
 
 <footer>
 
@@ -469,6 +924,10 @@ stroke="#E1306C" stroke-width="2"/>
 </svg>
 </a>
 
+</div>
+
+<div class="footer-owner">
+Owner: Mr. Sunil Narkhede
 </div>
 
 © 2026 WINNER ELECTRICALS. All Rights Reserved.
